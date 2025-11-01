@@ -1,0 +1,195 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html{
+  scroll-behavior: smooth;
+}
+*{
+    font-family: "Raleway", sans-serif;
+    font-weight: 350;
+    font-style: normal;
+}
+@keyframes fadeInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.5s ease-in-out;
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.5s forwards; /* 0.5 seconds duration */
+}
+
+.delay-300 {
+  animation-delay: 0.3s;
+}
+
+.delay-500 {
+  animation-delay: 0.5s;
+}
+.effect3d {
+  animation-name: effect3d;
+  animation-duration: 2s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes effect3d {
+  to {
+    text-shadow: 0 2px 0 #d1d1d1, 
+                 0 4px 0 #b3b3b3, 
+                 0 6px 0 #8f8f8f, 
+                 0 8px 0 #7b7b7b, 
+                 0 10px 5px rgba(0, 0, 0, .2), 
+                 0 12px 10px rgba(0, 0, 0, .3), 
+                 0 15px 15px rgba(0, 0, 0, .4), 
+                 0 20px 20px rgba(0, 0, 0, .5);
+  }
+}
+.open {
+  width: 473px;
+  margin: 0 auto;
+  overflow: hidden;
+  display: inline-flex;
+  animation-name: open;
+}
+@keyframes open {
+  from { width: 0 }
+}
+@keyframes lePushReleaseFrom {
+  from {
+      transform: scale(3, 3);
+      opacity: 0;
+  }
+  50% {
+      transform: scale(0.5, 0.5);
+      opacity: 1; /* Optionally make it visible at 50% */
+  }
+  to {
+      transform: scale(1, 1);
+      opacity: 1; /* Ensure it remains visible at the end */
+  }
+}
+@keyframes leBlurIn {
+  from {
+      transform: scaleX(0.2) translateY(20px);
+      filter: blur(5px);
+      opacity: 0;
+  }
+  to {
+      transform: scaleX(1) translateY(0);
+      filter: blur(0);
+      opacity: 1;
+  }
+}
+
+.leBlurIn {
+  animation-name: leBlurIn;
+  animation-fill-mode: forwards; /* Ensures the final state persists */
+  animation-duration: 1s; /* Adjust duration as needed */
+  animation-delay: 0.1s; /* Add your desired delay */
+}
+@keyframes shockInLeft {
+  from {
+      transform: translateX(-800px); /* Start off-screen to the left */
+  }
+  35% {
+      transform: translateX(50px); /* Move slightly to the right */
+  }
+  43% {
+      transform: translateX(0); /* End at its original position */
+  }
+}
+
+.shockInLeft {
+  animation-name: shockInLeft;
+  animation-fill-mode: forwards; /* Ensure the final state persists */
+  animation-duration: 1s; /* Adjust duration as needed */
+  animation-delay: 0.1s; /* Add your desired delay */
+}
+@keyframes wave {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+/* Add this to your CSS file for custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 5px;
+  z-index: 9999; /* Width of the scrollbar */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #B17457; /* Color of the scrollbar thumb */
+  border-radius: 1px; /* Round edges of the thumb */
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(229, 227, 227); /* Color of the track */
+  border-radius: 1px; /* Round edges of the track */
+}
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-300px); /* Start off-screen */
+  }
+  to {
+    transform: translateX(0); /* End at the original position */
+  }
+}
+
+/* Apply the animation to your heading */
+.heading-I {
+  transform: translateX(-300px); /* Start position */
+  animation: slideInLeft 3s ease-in-out both; /* Apply the animation */
+}
+
+
+@keyframes surf {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes surf-fade {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-surf-slow {
+  animation: surf 4s ease-in-out forwards;
+}
+
+.animate-surf-fade {
+  animation: surf-fade 5s ease-in-out forwards;
+}
